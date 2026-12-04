@@ -21,7 +21,7 @@ jobs:
   doc-sources:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       # No setup-beam: this check is curl and shell. It reads no Elixir and compiles
       # nothing, so it has no reason to spend a BEAM install.
